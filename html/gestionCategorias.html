@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Categorías</title>
+    <link rel="stylesheet" href="../css/gestionCategorias.css">
+    <script src="../js/gestionCategorias.js" defer></script>
+</head>
+<body>
+
+    <div class="contenedorPrincipal">
+
+        <h2 class="tituloPagina">Gestión de Categorías</h2>
+
+        <div class="formularioCategorias">
+
+            <label>ID (autogenerado)</label>
+            <input type="text" id="campoIdCategoria" class="campoTexto" readonly>
+
+            <label>Nombre de la categoría</label>
+            <input type="text" id="campoNombreCategoria" class="campoTexto">
+
+            <label>Descripción</label>
+            <input type="text" id="campoDescripcionCategoria" class="campoTexto">
+
+            <div class="botonesFormulario">
+                <button class="botonAccion" onclick="crearCategoria()">Crear</button>
+                <button class="botonAccion" onclick="leerCategorias()">Leer</button>
+                <button class="botonAccion" onclick="actualizarCategoria()">Actualizar</button>
+                <button class="botonAccion" onclick="eliminarCategoria()">Eliminar</button>
+                <button class="botonAccion" onclick="limpiarFormulario()">Limpiar</button>
+            </div>
+
+        </div>
+
+        <h3 class="tituloTabla">Listado de Categorías</h3>
+
+        <table class="tablaCategorias">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Descripción</th>
+                </tr>
+            </thead>
+            <tbody id="tablaCategorias">
+               
+                
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>

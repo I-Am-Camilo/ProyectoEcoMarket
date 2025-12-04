@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Usuarios</title>
+    <link rel="stylesheet" href="../css/gestionUsuario.css">
+    <script src="../js/gestionUsuario.js" defer></script>
+</head>
+
+<body>
+    <div class="contenedor-principal">
+        <h1 class="titulo-principal">Gestión de Usuarios</h1>
+
+        <div class="botones-principales">
+            <button onclick="mostrarFormulario('crear')">Crear Usuario</button>
+            <button onclick="mostrarFormulario('editar')">Actualizar Usuario</button>
+            <button onclick="eliminarUsuario()">Eliminar Usuario</button>
+        </div>
+
+        <table class="tabla-usuarios">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Rol</th>
+                    <th>Teléfonos</th>
+                    <th>Fecha de registro</th>
+                </tr>
+            </thead>
+            <tbody id="tablaUsuarios"></tbody>
+        </table>
+
+      
+        <div class="formulario-usuario" id="formularioUsuario">
+            <h2 id="tituloFormulario">Agregar Usuario</h2>
+
+            <input type="hidden" id="campoIdUsuario">
+
+            <label>Nombre:</label>
+            <input type="text" id="campoNombreUsuario">
+
+            <label>Correo:</label>
+            <input type="email" id="campoCorreoUsuario">
+
+            <label>Contraseña:</label>
+            <input type="password" id="campoPasswordUsuario">
+
+            <label>Teléfono:</label>
+            <input type="text" id="campoTelefonoUsuario">
+
+            <label>Rol:</label>
+            <select id="campoRolUsuario">
+                <option value="Administrador">Administrador</option>
+                <option value="Vendedor">Vendedor</option>
+                <option value="Usuario">Usuario</option>
+            </select>
+
+            <div class="botones-formulario">
+                <button onclick="guardarUsuario()">Guardar</button>
+                <button onclick="ocultarFormulario()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

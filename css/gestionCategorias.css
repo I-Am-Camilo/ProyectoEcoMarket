@@ -1,0 +1,64 @@
+body {
+    background-color: #f3fdf3;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.contenedorPrincipal {
+    width: 600px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+
+.tituloPagina, .tituloTabla {
+    text-align: center;
+    color: #2e7d32;
+}
+
+.formularioCategorias {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campoTexto {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #8ccf8c;
+}
+
+.botonesFormulario {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.botonAccion {
+    background-color: #4caf50;
+    border: none;
+    color: white;
+    padding: 10px;
+    width: 100px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.tablaCategorias {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+.tablaCategorias th, .tablaCategorias td {
+    border: 1px solid #cce8cc;
+    padding: 8px;
+    text-align: center;
+}
+
+.tablaCategorias th {
+    background-color: #e8f5e9;
+}

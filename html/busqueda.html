@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Búsqueda y Filtros</title>
+    <link rel="stylesheet" href="../css/busqueda.css">
+    <script src="../js/busqueda.js" defer></script>
+</head>
+<body>
+
+    <h1 class="titulo-principal">Catálogo + Búsqueda / Filtros</h1>
+
+    
+    <div class="contenedor-formulario">
+
+        <div class="grupo-campos">
+            <label>Nombre del Producto:</label>
+            <input type="text" id="filtroNombre" placeholder="Ej: Shampoo Eco">
+        </div>
+
+        <div class="grupo-campos">
+            <label>Categoría:</label>
+            <select id="filtroCategoria"></select>
+        </div>
+
+        <div class="grupo-campos">
+            <label>Etiqueta Ecológica:</label>
+            <select id="filtroEtiqueta">
+                <option value="">Seleccione</option>
+                <option value="Orgánico">Orgánico</option>
+                <option value="Biodegradable">Biodegradable</option>
+                <option value="Reutilizable">Reutilizable</option>
+            </select>
+        </div>
+
+        <button class="boton-buscar" onclick="buscarProductos()">Buscar</button>
+
+    </div>
+
+    
+    <h2 class="titulo-tabla">Resultados de la búsqueda</h2>
+    <table class="tabla-resultados">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Categoría</th>
+                <th>Etiqueta</th>
+                <th>Precio</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody id="tablaResultados">
+            
+        </tbody>
+    </table>
+
+</body>
+</html>

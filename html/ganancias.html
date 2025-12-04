@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultas de Ganancias</title>
+    <link rel="stylesheet" href="../css/ganancias.css">
+    <script src="../js/ganancias.js" defer></script>
+</head>
+<body>
+    <h1 class="titulo-principal">Consultas de Ganancias</h1>
+
+    <div class="contenedor-formulario">
+
+        <h2>Ganancias por Mes</h2>
+        <div class="grupo-campos">
+            <label>Año:</label>
+            <input type="number" id="anioMes" value="2025">
+        </div>
+        <button class="boton-consultar" onclick="consultarGananciasPorMes()">Consultar por Mes</button>
+
+        <h3>Tabla de Ganancias por Mes</h3>
+        <table id="tablaMes">
+            <thead>
+                <tr>
+                    <th>Mes</th>
+                    <th>Ganancia ($)</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <canvas id="graficoMes" width="600" height="300"></canvas>
+
+        <hr>
+
+        <h2>Ganancias por Producto</h2>
+        <div class="grupo-campos">
+            <label>Año:</label>
+            <input type="number" id="anioProducto" value="2025">
+        </div>
+        <div class="grupo-campos">
+            <label>Producto:</label>
+            <select id="productoSeleccionado"></select>
+        </div>
+        <button class="boton-consultar" onclick="consultarGananciasPorProducto()">Consultar por Producto</button>
+
+        <h3>Tabla de Ganancias por Producto</h3>
+        <table id="tablaProducto">
+            <thead>
+                <tr>
+                    <th>Mes</th>
+                    <th>Precio de Venta ($)</th>
+                    <th>Costo ($)</th>
+                    <th>Cantidad Vendida</th>
+                    <th>Ganancia ($)</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+        <canvas id="graficoProducto" width="600" height="300"></canvas>
+
+    </div>
+</body>
+</html>

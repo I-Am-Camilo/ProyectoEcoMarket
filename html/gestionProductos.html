@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Productos</title>
+    <link rel="stylesheet" href="../css/gestionProductos.css">
+    <script src="../js/gestionProductos.js" defer></script>
+</head>
+<body>
+
+<div class="contenedorPrincipal">
+
+    <h2 class="tituloPagina">Gestión de Productos</h2>
+
+    <div class="formularioProductos">
+
+        <label>ID (autogenerado)</label>
+        <input type="text" id="campoIdProducto" class="campoTexto" readonly>
+
+        <label>Nombre del producto</label>
+        <input type="text" id="campoNombreProducto" class="campoTexto">
+
+        <label>Descripción</label>
+        <input type="text" id="campoDescripcionProducto" class="campoTexto">
+
+        <label>Costo</label>
+        <input type="number" id="campoCostoProducto" class="campoTexto">
+
+        <label>Precio</label>
+        <input type="number" id="campoPrecioProducto" class="campoTexto">
+
+        <label>Categoría</label>
+        <select id="campoCategoriaProducto" class="campoTexto"></select>
+
+        <label>Etiqueta</label>
+        <select id="campoEtiquetaProducto" class="campoTexto">
+            <option value="">Seleccione</option>
+            <option value="Orgánico">Orgánico</option>
+            <option value="Biodegradable">Biodegradable</option>
+            <option value="Vegano">Vegano</option>
+        </select>
+
+        <label>Estado</label>
+        <select id="campoEstadoProducto" class="campoTexto">
+            <option value="">Seleccione</option>
+            <option value="Disponible">Disponible</option>
+            <option value="Agotado">Agotado</option>
+            <option value="Nuevo">Nuevo</option>
+        </select>
+
+        <label>Imagen (URL)</label>
+        <input type="text" id="campoImagenProducto" class="campoTexto">
+
+        <label>Impacto ecológico (CO₂ evitado)</label>
+        <input type="number" id="campoImpactoProducto" class="campoTexto">
+
+        <div class="botonesFormulario">
+            <button class="botonAccion" onclick="crearProducto()">Crear</button>
+            <button class="botonAccion" onclick="leerProductos()">Leer</button>
+            <button class="botonAccion" onclick="actualizarProducto()">Actualizar</button>
+            <button class="botonAccion" onclick="eliminarProducto()">Eliminar</button>
+            <button class="botonAccion" onclick="limpiarFormularioProducto()">Limpiar</button>
+        </div>
+
+    </div>
+
+    <h3 class="tituloTabla">Listado de Productos</h3>
+
+    <table class="tablaProductos">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Nombre</th>
+                <th>Categoría</th>
+                <th>Precio</th>
+                <th>Etiqueta</th>
+                <th>Estado</th>
+            </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+    </table>
+
+</div>
+
+</body>
+</html>
+
+

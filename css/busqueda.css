@@ -1,0 +1,100 @@
+
+body {
+    font-family: Arial, sans-serif;
+    padding: 30px;
+    background-color: #f3fff3;
+}
+
+.titulo-principal {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 40px;
+}
+
+
+.contenedor-formulario {
+    width: 350px;
+    margin: 0 auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0px 3px 10px rgba(0,0,0,0.1);
+}
+
+.grupo-campos {
+    margin-bottom: 20px;
+}
+
+.grupo-campos label {
+    display: block;
+    margin-bottom: 6px;
+    color: #1b5e20;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #a5d6a7;
+    border-radius: 6px;
+}
+
+
+.boton-buscar {
+    width: 100%;
+    margin-top: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    background-color: #66bb6a;
+    color: white;
+    cursor: pointer;
+}
+
+.boton-buscar:hover {
+    background-color: #57a65b;
+}
+
+
+.titulo-tabla {
+    text-align: center;
+    color: #2e7d32;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+.tabla-resultados {
+    width: 90%;
+    margin: 0 auto 30px auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.tabla-resultados th,
+.tabla-resultados td {
+    border: 1px solid #cce8cc;
+    padding: 8px;
+    text-align: center;
+}
+
+.tabla-resultados th {
+    background-color: #e8f5e9;
+    color: #1b5e20;
+}
+
+
+.boton-agregar {
+    padding: 5px 10px;
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.boton-agregar:hover {
+    background-color: #388e3c;
+}

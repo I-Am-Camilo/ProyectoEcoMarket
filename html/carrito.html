@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de Compras</title>
+    <link rel="stylesheet" href="../css/carrito.css">
+    <script src="../js/carrito.js" defer></script>
+</head>
+
+<body onload="mostrarCarrito()">
+
+    <h1 class="titulo-principal">Carrito de Compras 🛒</h1>
+
+    
+    <div class="contenedor-tabla">
+        <table class="tabla-carrito">
+            <thead>
+                <tr>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Precio Unitario</th>
+                    <th>Subtotal</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+
+            <tbody id="tablaCarrito">
+                
+            </tbody>
+
+        </table>
+    </div>
+
+   
+    <div class="info-pago">
+        <div class="total">
+            <span class="icono">$</span>
+            <strong>Total a pagar:</strong>
+        </div>
+
+        <div>
+            <select class="select-pago">
+                <option>Métodos de pago</option>
+                <option>Tarjeta</option>
+                <option>Nequi</option>
+                <option>PSE</option>
+            </select>
+        </div>
+    </div>
+
+   
+    <div class="contenedor-botones">
+        <button class="boton-vaciar">Vaciar Carrito</button>
+        <button class="boton-confirmar">Confirmar Compra</button>
+        <button class="boton-cancelar">Cancelar Compra</button>
+    </div>
+
+    
+    <h2 class="subtitulo">Registro de Compra</h2>
+
+    <div class="contenedor-formulario">
+
+        <div class="grupo-campos">
+            <label>Producto:</label>
+            <select id="registroProducto"></select>
+        </div>
+
+
+        <div class="grupo-campos">
+            <label>Cantidad:</label>
+            <div class="cantidad-contenedor">
+                <button class="boton-contador" onclick="modificarCantidad(-1)">-</button>
+                <input type="text" id="registroCantidad" value="1" disabled>
+                <button class="boton-contador" onclick="modificarCantidad(1)">+</button>
+            </div>
+        </div>
+
+        <div class="grupo-campos">
+            <label>Precio Unitario:</label>
+            <input type="text" id="registroPrecio" value="0" disabled>
+        </div>
+
+        <div class="grupo-campos">
+            <label>Subtotal:</label>
+            <input type="text" id="registroSubtotal" value="0" disabled>
+        </div>
+
+
+    </div>
+
+   
+    <div class="contenedor-regresar">
+        <button class="boton-regresar">Volver al Menú</button>
+    </div>
+
+</body>
+
+</html>
